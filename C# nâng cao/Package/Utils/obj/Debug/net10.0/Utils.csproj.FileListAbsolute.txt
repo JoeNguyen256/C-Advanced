@@ -1,0 +1,11 @@
+C:\Users\minhk\OneDrive\Desktop\Utils\bin\Debug\net10.0\Utils.deps.json
+C:\Users\minhk\OneDrive\Desktop\Utils\bin\Debug\net10.0\Utils.dll
+C:\Users\minhk\OneDrive\Desktop\Utils\bin\Debug\net10.0\Utils.pdb
+C:\Users\minhk\OneDrive\Desktop\Utils\obj\Debug\net10.0\Utils.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minhk\OneDrive\Desktop\Utils\obj\Debug\net10.0\Utils.AssemblyInfoInputs.cache
+C:\Users\minhk\OneDrive\Desktop\Utils\obj\Debug\net10.0\Utils.AssemblyInfo.cs
+C:\Users\minhk\OneDrive\Desktop\Utils\obj\Debug\net10.0\Utils.csproj.CoreCompileInputs.cache
+C:\Users\minhk\OneDrive\Desktop\Utils\obj\Debug\net10.0\Utils.dll
+C:\Users\minhk\OneDrive\Desktop\Utils\obj\Debug\net10.0\refint\Utils.dll
+C:\Users\minhk\OneDrive\Desktop\Utils\obj\Debug\net10.0\Utils.pdb
+C:\Users\minhk\OneDrive\Desktop\Utils\obj\Debug\net10.0\ref\Utils.dll

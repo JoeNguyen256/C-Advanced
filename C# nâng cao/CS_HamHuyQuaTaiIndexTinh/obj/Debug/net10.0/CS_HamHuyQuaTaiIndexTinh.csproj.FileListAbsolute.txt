@@ -1,0 +1,14 @@
+C:\Users\minhk\OneDrive\Desktop\CS_HamHuyQuaTaiIndexTinh\bin\Debug\net10.0\CS_HamHuyQuaTaiIndexTinh.exe
+C:\Users\minhk\OneDrive\Desktop\CS_HamHuyQuaTaiIndexTinh\bin\Debug\net10.0\CS_HamHuyQuaTaiIndexTinh.deps.json
+C:\Users\minhk\OneDrive\Desktop\CS_HamHuyQuaTaiIndexTinh\bin\Debug\net10.0\CS_HamHuyQuaTaiIndexTinh.runtimeconfig.json
+C:\Users\minhk\OneDrive\Desktop\CS_HamHuyQuaTaiIndexTinh\bin\Debug\net10.0\CS_HamHuyQuaTaiIndexTinh.dll
+C:\Users\minhk\OneDrive\Desktop\CS_HamHuyQuaTaiIndexTinh\bin\Debug\net10.0\CS_HamHuyQuaTaiIndexTinh.pdb
+C:\Users\minhk\OneDrive\Desktop\CS_HamHuyQuaTaiIndexTinh\obj\Debug\net10.0\CS_HamHuyQuaTaiIndexTinh.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minhk\OneDrive\Desktop\CS_HamHuyQuaTaiIndexTinh\obj\Debug\net10.0\CS_HamHuyQuaTaiIndexTinh.AssemblyInfoInputs.cache
+C:\Users\minhk\OneDrive\Desktop\CS_HamHuyQuaTaiIndexTinh\obj\Debug\net10.0\CS_HamHuyQuaTaiIndexTinh.AssemblyInfo.cs
+C:\Users\minhk\OneDrive\Desktop\CS_HamHuyQuaTaiIndexTinh\obj\Debug\net10.0\CS_HamHuyQuaTaiIndexTinh.csproj.CoreCompileInputs.cache
+C:\Users\minhk\OneDrive\Desktop\CS_HamHuyQuaTaiIndexTinh\obj\Debug\net10.0\CS_HamHuyQuaTaiIndexTinh.dll
+C:\Users\minhk\OneDrive\Desktop\CS_HamHuyQuaTaiIndexTinh\obj\Debug\net10.0\refint\CS_HamHuyQuaTaiIndexTinh.dll
+C:\Users\minhk\OneDrive\Desktop\CS_HamHuyQuaTaiIndexTinh\obj\Debug\net10.0\CS_HamHuyQuaTaiIndexTinh.pdb
+C:\Users\minhk\OneDrive\Desktop\CS_HamHuyQuaTaiIndexTinh\obj\Debug\net10.0\CS_HamHuyQuaTaiIndexTinh.genruntimeconfig.cache
+C:\Users\minhk\OneDrive\Desktop\CS_HamHuyQuaTaiIndexTinh\obj\Debug\net10.0\ref\CS_HamHuyQuaTaiIndexTinh.dll

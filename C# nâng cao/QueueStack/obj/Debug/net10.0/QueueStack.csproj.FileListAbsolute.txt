@@ -1,0 +1,14 @@
+C:\Users\minhk\OneDrive\Desktop\QueueStack\bin\Debug\net10.0\QueueStack.exe
+C:\Users\minhk\OneDrive\Desktop\QueueStack\bin\Debug\net10.0\QueueStack.deps.json
+C:\Users\minhk\OneDrive\Desktop\QueueStack\bin\Debug\net10.0\QueueStack.runtimeconfig.json
+C:\Users\minhk\OneDrive\Desktop\QueueStack\bin\Debug\net10.0\QueueStack.dll
+C:\Users\minhk\OneDrive\Desktop\QueueStack\bin\Debug\net10.0\QueueStack.pdb
+C:\Users\minhk\OneDrive\Desktop\QueueStack\obj\Debug\net10.0\QueueStack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minhk\OneDrive\Desktop\QueueStack\obj\Debug\net10.0\QueueStack.AssemblyInfoInputs.cache
+C:\Users\minhk\OneDrive\Desktop\QueueStack\obj\Debug\net10.0\QueueStack.AssemblyInfo.cs
+C:\Users\minhk\OneDrive\Desktop\QueueStack\obj\Debug\net10.0\QueueStack.csproj.CoreCompileInputs.cache
+C:\Users\minhk\OneDrive\Desktop\QueueStack\obj\Debug\net10.0\QueueStack.dll
+C:\Users\minhk\OneDrive\Desktop\QueueStack\obj\Debug\net10.0\refint\QueueStack.dll
+C:\Users\minhk\OneDrive\Desktop\QueueStack\obj\Debug\net10.0\QueueStack.pdb
+C:\Users\minhk\OneDrive\Desktop\QueueStack\obj\Debug\net10.0\QueueStack.genruntimeconfig.cache
+C:\Users\minhk\OneDrive\Desktop\QueueStack\obj\Debug\net10.0\ref\QueueStack.dll

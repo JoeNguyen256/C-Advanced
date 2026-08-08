@@ -1,0 +1,14 @@
+C:\Users\minhk\OneDrive\Desktop\CS_lambda\bin\Debug\net10.0\CS_lambda.exe
+C:\Users\minhk\OneDrive\Desktop\CS_lambda\bin\Debug\net10.0\CS_lambda.deps.json
+C:\Users\minhk\OneDrive\Desktop\CS_lambda\bin\Debug\net10.0\CS_lambda.runtimeconfig.json
+C:\Users\minhk\OneDrive\Desktop\CS_lambda\bin\Debug\net10.0\CS_lambda.dll
+C:\Users\minhk\OneDrive\Desktop\CS_lambda\bin\Debug\net10.0\CS_lambda.pdb
+C:\Users\minhk\OneDrive\Desktop\CS_lambda\obj\Debug\net10.0\CS_lambda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minhk\OneDrive\Desktop\CS_lambda\obj\Debug\net10.0\CS_lambda.AssemblyInfoInputs.cache
+C:\Users\minhk\OneDrive\Desktop\CS_lambda\obj\Debug\net10.0\CS_lambda.AssemblyInfo.cs
+C:\Users\minhk\OneDrive\Desktop\CS_lambda\obj\Debug\net10.0\CS_lambda.csproj.CoreCompileInputs.cache
+C:\Users\minhk\OneDrive\Desktop\CS_lambda\obj\Debug\net10.0\CS_lambda.dll
+C:\Users\minhk\OneDrive\Desktop\CS_lambda\obj\Debug\net10.0\refint\CS_lambda.dll
+C:\Users\minhk\OneDrive\Desktop\CS_lambda\obj\Debug\net10.0\CS_lambda.pdb
+C:\Users\minhk\OneDrive\Desktop\CS_lambda\obj\Debug\net10.0\CS_lambda.genruntimeconfig.cache
+C:\Users\minhk\OneDrive\Desktop\CS_lambda\obj\Debug\net10.0\ref\CS_lambda.dll

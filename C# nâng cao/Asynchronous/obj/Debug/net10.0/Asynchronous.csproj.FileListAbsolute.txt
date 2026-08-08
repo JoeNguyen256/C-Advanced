@@ -1,0 +1,14 @@
+C:\Users\minhk\OneDrive\Desktop\Asynchronous\bin\Debug\net10.0\Asynchronous.exe
+C:\Users\minhk\OneDrive\Desktop\Asynchronous\bin\Debug\net10.0\Asynchronous.deps.json
+C:\Users\minhk\OneDrive\Desktop\Asynchronous\bin\Debug\net10.0\Asynchronous.runtimeconfig.json
+C:\Users\minhk\OneDrive\Desktop\Asynchronous\bin\Debug\net10.0\Asynchronous.dll
+C:\Users\minhk\OneDrive\Desktop\Asynchronous\bin\Debug\net10.0\Asynchronous.pdb
+C:\Users\minhk\OneDrive\Desktop\Asynchronous\obj\Debug\net10.0\Asynchronous.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minhk\OneDrive\Desktop\Asynchronous\obj\Debug\net10.0\Asynchronous.AssemblyInfoInputs.cache
+C:\Users\minhk\OneDrive\Desktop\Asynchronous\obj\Debug\net10.0\Asynchronous.AssemblyInfo.cs
+C:\Users\minhk\OneDrive\Desktop\Asynchronous\obj\Debug\net10.0\Asynchronous.csproj.CoreCompileInputs.cache
+C:\Users\minhk\OneDrive\Desktop\Asynchronous\obj\Debug\net10.0\Asynchronous.dll
+C:\Users\minhk\OneDrive\Desktop\Asynchronous\obj\Debug\net10.0\refint\Asynchronous.dll
+C:\Users\minhk\OneDrive\Desktop\Asynchronous\obj\Debug\net10.0\Asynchronous.pdb
+C:\Users\minhk\OneDrive\Desktop\Asynchronous\obj\Debug\net10.0\Asynchronous.genruntimeconfig.cache
+C:\Users\minhk\OneDrive\Desktop\Asynchronous\obj\Debug\net10.0\ref\Asynchronous.dll

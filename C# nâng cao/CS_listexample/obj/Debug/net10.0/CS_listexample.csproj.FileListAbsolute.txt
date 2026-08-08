@@ -1,0 +1,14 @@
+C:\Users\minhk\OneDrive\Desktop\CS_listexample\bin\Debug\net10.0\CS_listexample.exe
+C:\Users\minhk\OneDrive\Desktop\CS_listexample\bin\Debug\net10.0\CS_listexample.deps.json
+C:\Users\minhk\OneDrive\Desktop\CS_listexample\bin\Debug\net10.0\CS_listexample.runtimeconfig.json
+C:\Users\minhk\OneDrive\Desktop\CS_listexample\bin\Debug\net10.0\CS_listexample.dll
+C:\Users\minhk\OneDrive\Desktop\CS_listexample\bin\Debug\net10.0\CS_listexample.pdb
+C:\Users\minhk\OneDrive\Desktop\CS_listexample\obj\Debug\net10.0\CS_listexample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minhk\OneDrive\Desktop\CS_listexample\obj\Debug\net10.0\CS_listexample.AssemblyInfoInputs.cache
+C:\Users\minhk\OneDrive\Desktop\CS_listexample\obj\Debug\net10.0\CS_listexample.AssemblyInfo.cs
+C:\Users\minhk\OneDrive\Desktop\CS_listexample\obj\Debug\net10.0\CS_listexample.csproj.CoreCompileInputs.cache
+C:\Users\minhk\OneDrive\Desktop\CS_listexample\obj\Debug\net10.0\CS_listexample.dll
+C:\Users\minhk\OneDrive\Desktop\CS_listexample\obj\Debug\net10.0\refint\CS_listexample.dll
+C:\Users\minhk\OneDrive\Desktop\CS_listexample\obj\Debug\net10.0\CS_listexample.pdb
+C:\Users\minhk\OneDrive\Desktop\CS_listexample\obj\Debug\net10.0\CS_listexample.genruntimeconfig.cache
+C:\Users\minhk\OneDrive\Desktop\CS_listexample\obj\Debug\net10.0\ref\CS_listexample.dll

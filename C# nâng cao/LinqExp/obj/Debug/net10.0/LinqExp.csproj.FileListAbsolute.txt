@@ -1,0 +1,14 @@
+C:\Users\minhk\OneDrive\Desktop\LinqExp\bin\Debug\net10.0\LinqExp.exe
+C:\Users\minhk\OneDrive\Desktop\LinqExp\bin\Debug\net10.0\LinqExp.deps.json
+C:\Users\minhk\OneDrive\Desktop\LinqExp\bin\Debug\net10.0\LinqExp.runtimeconfig.json
+C:\Users\minhk\OneDrive\Desktop\LinqExp\bin\Debug\net10.0\LinqExp.dll
+C:\Users\minhk\OneDrive\Desktop\LinqExp\bin\Debug\net10.0\LinqExp.pdb
+C:\Users\minhk\OneDrive\Desktop\LinqExp\obj\Debug\net10.0\LinqExp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minhk\OneDrive\Desktop\LinqExp\obj\Debug\net10.0\LinqExp.AssemblyInfoInputs.cache
+C:\Users\minhk\OneDrive\Desktop\LinqExp\obj\Debug\net10.0\LinqExp.AssemblyInfo.cs
+C:\Users\minhk\OneDrive\Desktop\LinqExp\obj\Debug\net10.0\LinqExp.csproj.CoreCompileInputs.cache
+C:\Users\minhk\OneDrive\Desktop\LinqExp\obj\Debug\net10.0\LinqExp.dll
+C:\Users\minhk\OneDrive\Desktop\LinqExp\obj\Debug\net10.0\refint\LinqExp.dll
+C:\Users\minhk\OneDrive\Desktop\LinqExp\obj\Debug\net10.0\LinqExp.pdb
+C:\Users\minhk\OneDrive\Desktop\LinqExp\obj\Debug\net10.0\LinqExp.genruntimeconfig.cache
+C:\Users\minhk\OneDrive\Desktop\LinqExp\obj\Debug\net10.0\ref\LinqExp.dll

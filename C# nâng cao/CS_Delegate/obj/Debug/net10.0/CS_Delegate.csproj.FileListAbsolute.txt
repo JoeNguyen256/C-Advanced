@@ -1,0 +1,14 @@
+C:\Users\minhk\OneDrive\Desktop\CS_Delegate\bin\Debug\net10.0\CS_Delegate.exe
+C:\Users\minhk\OneDrive\Desktop\CS_Delegate\bin\Debug\net10.0\CS_Delegate.deps.json
+C:\Users\minhk\OneDrive\Desktop\CS_Delegate\bin\Debug\net10.0\CS_Delegate.runtimeconfig.json
+C:\Users\minhk\OneDrive\Desktop\CS_Delegate\bin\Debug\net10.0\CS_Delegate.dll
+C:\Users\minhk\OneDrive\Desktop\CS_Delegate\bin\Debug\net10.0\CS_Delegate.pdb
+C:\Users\minhk\OneDrive\Desktop\CS_Delegate\obj\Debug\net10.0\CS_Delegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minhk\OneDrive\Desktop\CS_Delegate\obj\Debug\net10.0\CS_Delegate.AssemblyInfoInputs.cache
+C:\Users\minhk\OneDrive\Desktop\CS_Delegate\obj\Debug\net10.0\CS_Delegate.AssemblyInfo.cs
+C:\Users\minhk\OneDrive\Desktop\CS_Delegate\obj\Debug\net10.0\CS_Delegate.csproj.CoreCompileInputs.cache
+C:\Users\minhk\OneDrive\Desktop\CS_Delegate\obj\Debug\net10.0\CS_Delegate.dll
+C:\Users\minhk\OneDrive\Desktop\CS_Delegate\obj\Debug\net10.0\refint\CS_Delegate.dll
+C:\Users\minhk\OneDrive\Desktop\CS_Delegate\obj\Debug\net10.0\CS_Delegate.pdb
+C:\Users\minhk\OneDrive\Desktop\CS_Delegate\obj\Debug\net10.0\CS_Delegate.genruntimeconfig.cache
+C:\Users\minhk\OneDrive\Desktop\CS_Delegate\obj\Debug\net10.0\ref\CS_Delegate.dll
